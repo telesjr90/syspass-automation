@@ -1,0 +1,14 @@
+.env
+*.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.secret
+*.log
+tmp/
+temp/
+.vscode/
+.idea/
+sysPass/

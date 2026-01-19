@@ -1,0 +1,22 @@
+{
+  "templates": [
+    {
+      "name": "TEMPLATE - <CLIENT> - <CATEGORY> - Shared Vault",
+      "client": "HQ NorthAmerica",
+      "category": "Operations",
+      "userGroup": "Staff_HQ_NorthAmerica",
+      "login": "template",
+      "url": "https://example.invalid",
+      "notes": "Template placeholder. Replace with real credential entry. Owner group: <USERGROUP>. Client: <CLIENT>. Category: <CATEGORY>."
+    }
+  ],
+  "matrixTemplate": {
+    "name": "TEMPLATE - <CLIENT> - <CATEGORY> - Shared Vault",
+    "client": "<CLIENT>",
+    "category": "<CATEGORY>",
+    "userGroup": "<USERGROUP>",
+    "login": "template",
+    "url": "https://example.invalid",
+    "notes": "Template placeholder. Replace with real credential entry. Owner group: <USERGROUP>. Client: <CLIENT>. Category: <CATEGORY>."
+  }
+}

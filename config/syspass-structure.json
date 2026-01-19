@@ -1,0 +1,92 @@
+{
+  "clients": [
+    {
+      "name": "HQ NorthAmerica",
+      "description": "Headquarters - North America region"
+    },
+    {
+      "name": "UK_Staff",
+      "description": "United Kingdom staff region"
+    },
+    {
+      "name": "DE_Germany_Staff",
+      "description": "Germany staff region"
+    },
+    {
+      "name": "PT_Portugal_Staff",
+      "description": "Portugal staff region"
+    },
+    {
+      "name": "AU_Staff",
+      "description": "Australia staff region"
+    },
+    {
+      "name": "Global_Contractors",
+      "description": "Global contractors access bucket"
+    },
+    {
+      "name": "Agencies_&_Vendors",
+      "description": "External agencies and vendors"
+    }
+  ],
+  "categories": [
+    {
+      "name": "C-Level & Management",
+      "description": "Executive leadership and management"
+    },
+    {
+      "name": "Operations",
+      "description": "Operations and internal services"
+    },
+    {
+      "name": "Accounting & Finance",
+      "description": "Accounting and finance"
+    },
+    {
+      "name": "Marketing",
+      "description": "Marketing and communications"
+    },
+    {
+      "name": "Coach Recruitment",
+      "description": "Recruiting and onboarding"
+    },
+    {
+      "name": "Coach Success",
+      "description": "Coach success and enablement"
+    },
+    {
+      "name": "Implementation",
+      "description": "Implementation and delivery"
+    }
+  ],
+  "userGroups": [
+    {
+      "name": "Staff_HQ_NorthAmerica",
+      "description": "HQ North America staff access"
+    },
+    {
+      "name": "Staff_UK",
+      "description": "UK staff access"
+    },
+    {
+      "name": "Staff_DE_Germany",
+      "description": "Germany staff access"
+    },
+    {
+      "name": "Staff_PT_Portugal",
+      "description": "Portugal staff access"
+    },
+    {
+      "name": "Staff_AU",
+      "description": "Australia staff access"
+    },
+    {
+      "name": "Contractors_Global",
+      "description": "Global contractor access"
+    },
+    {
+      "name": "Contractors_Agencies_Vendors",
+      "description": "Agencies and vendors access"
+    }
+  ]
+}
